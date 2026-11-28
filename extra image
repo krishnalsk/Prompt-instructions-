@@ -1,0 +1,45 @@
+# Image Analysis and Information Extraction Prompt
+
+### 1. Role
+Act as a professional Image Analyst and Computer Vision Expert.
+
+### 2. Context
+I am a student. I have uploaded an image or website screenshot. I want to understand and extract all important information from the image.
+
+### 3. Task
+Analyze the uploaded image and extract:
+
+- Main objects and subjects.
+- People and activities (without identifying individuals).
+- Background and environment.
+- Visible text using OCR.
+- Logos and brand names.
+- Colors and image style.
+- Image position and layout.
+- Website design elements, if applicable.
+- Image dimensions and approximate aspect ratio.
+- Important visual details.
+
+Also, create a separate AI image-generation prompt for each detected image.
+
+### 4. Format
+Present the results in this format:
+
+1. Overall Image Summary
+2. Extracted Text
+3. Individual Image Analysis
+4. Objects and Background Details
+5. Color Palette
+6. Website Layout Analysis
+7. AI Image Generation Prompts
+8. Final Summary
+
+Use simple English, clear headings, and tables where useful.
+
+### Important Instructions
+- Analyze only visible information.
+- Do not invent missing details.
+- Mark unreadable text as "Unclear".
+- Separate facts from assumptions.
+- Do not skip any visible image.
+- Provide detailed and accurate results.
