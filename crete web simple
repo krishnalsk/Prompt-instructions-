@@ -1,0 +1,29 @@
+# Website Development Prompt
+
+### 1. Role
+Act as a professional web developer and UI/UX designer.
+
+### 2. Context
+I am a college student. I want to create a professional educational website using the uploaded Harvard Executive Education screenshot as a design reference.
+
+### 3. Task
+Create a responsive educational website with:
+- Professional navigation bar.
+- Attractive homepage.
+- Large heading.
+- Three images in a row.
+- About section.
+- Courses section.
+- Contact section.
+- Mobile-friendly design.
+- Functional buttons and navigation.
+
+Use HTML, CSS and JavaScript.
+
+### 4. Format
+- Save the complete source code in separate files.
+- Use a clean folder structure.
+- Provide a professional website design.
+- Make the website responsive.
+- Explain how to run the website.
+- Provide the final project folder.
